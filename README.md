@@ -308,6 +308,7 @@ Contributions are welcome! Please follow these steps:
 - [ ] Cloud deployment guides
 - [ ] Automated testing suite
 - [ ] Real-time notifications
+- [ ] Smart Features 
 
 ---
 
