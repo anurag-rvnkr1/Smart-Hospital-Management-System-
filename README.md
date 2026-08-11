@@ -7,7 +7,7 @@
 [![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Django](https://img.shields.io/badge/Django-4.0+-092E20?style=for-the-badge&logo=django&logoColor=white)](https://www.djangoproject.com/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)](https://github.com/yourusername/Smart-Hospital-Management-System)
+[![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)](https://github.com/anurag-rvnkr1/Smart-Hospital-Management-System)
 
 [Features](#-features) • [Installation](#-installation) • [Usage](#-usage) • [Tech Stack](#-tech-stack) • [Screenshots](#-screenshots) • [Contributing](#-contributing)
 
@@ -105,7 +105,7 @@ pip --version
 
 1. **Clone the Repository**
 ```bash
-git clone https://github.com/yourusername/Smart-Hospital-Management-System.git
+git clone https://github.com/anurag-rvnkr1/Smart-Hospital-Management-System.git
 cd Smart-Hospital-Management-System
 ```
 
@@ -336,6 +336,6 @@ For support, email anurag.rvnkr@gmail.com or open an issue in the GitHub reposit
 
 
 
-[Report Bug](https://github.com/yourusername/Smart-Hospital-Management-System/issues) • [Request Feature](https://github.com/yourusername/Smart-Hospital-Management-System/issues)
+[Report Bug](https://github.com/anurag-rvnkr1/Smart-Hospital-Management-System/issues) • [Request Feature](https://github.com/anurag-rvnkr1/Smart-Hospital-Management-System/issues)
 
 </div>
